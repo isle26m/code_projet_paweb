@@ -26,7 +26,7 @@ function randomDate(start, end) {
 }
 
 const writeStream = fs.createWriteStream('big.log');
-const totalLines = 1000000;
+const totalLines = 50;
 let i = 0;
 
 function writeBatch() {
